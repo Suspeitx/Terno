@@ -1,0 +1,2 @@
+# Terno
+Server Minecraft Eterno
